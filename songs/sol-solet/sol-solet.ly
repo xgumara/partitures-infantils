@@ -74,7 +74,7 @@ noms = \lyricmode {
   \layout {
     \context {
       \Score
-      \override SpacingSpanner.base-shortest-duration = #(ly:make-moment 1/4)
+      \override SpacingSpanner.base-shortest-duration = #(ly:make-moment 1/8)
       \override SpacingSpanner.spacing-increment = #1.5
     }
     \context {
